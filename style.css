@@ -87,7 +87,7 @@ figure img{filter:grayscale(1) contrast(1.08);border-radius:18px;aspect-ratio:1;
 .other small{margin:0}
 /* Public credits */
 .credits{padding:48px 0}
-.marks{display:grid;grid-template-columns:repeat(5,1fr);align-items:center;gap:6%}
+.marks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;gap:6%}
 .marks img{filter:grayscale(1);object-fit:contain;height:68px;transition:filter .2s}
 .marks img[src^="ortus"],.marks a:nth-child(3) img{height:84px}
 .marks a:hover img{filter:none}
@@ -169,7 +169,7 @@ footer .text{box-shadow:none}
  .remit{grid-area:3/1/4/3;margin-top:10px}
  .remit h4{font-size:17px}
  .remit p{font-size:15px;margin-top:6px}
- .marks{grid-template-columns:repeat(2,1fr);gap:15px 32px}
+ .marks{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 32px}
  .marks img{height:54px}
  .marks a:last-child{grid-column:1/-1;justify-self:center;width:45%}
  .credits{padding:32px 0}
@@ -189,19 +189,16 @@ footer .text{box-shadow:none}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
-/* The gap between the e and G is at x=114 of 600. Keep the overlay sized to the ink image. */
-.guarantors-mark{display:block;position:relative;isolation:isolate;background:white}
+.guarantors-mark{display:block}
 .credit .guarantors-mark{width:min(100%,180px);align-self:start;margin-top:12px}
 @media(max-width:680px){.credit .guarantors-mark{width:148px}}
-.marks .guarantors-mark img,.credit .guarantors-mark img{height:auto;max-width:none;filter:contrast(1.3)}
-.guarantors-mark::after{content:"";position:absolute;inset:0 0 0 19%;background:#3bb454;mix-blend-mode:lighten;pointer-events:none}
-.marks .guarantors-mark::after{opacity:0;transition:opacity .2s}
-.marks a:is(:hover,:focus-visible) .guarantors-mark::after{opacity:1}
-@media(prefers-reduced-motion:reduce){.marks .guarantors-mark::after{transition:none}}
+.marks .guarantors-mark img,.credit .guarantors-mark img{height:auto;max-width:none}
+.marks .guarantors-mark img{filter:brightness(0)}
+.marks a:is(:hover,:focus-visible) .guarantors-mark img{filter:none}
+@media(prefers-reduced-motion:reduce){.marks .guarantors-mark img{transition:none}}
 
 .rolemark{width:min(180px,100%);margin-bottom:28px}
 .rolemark img{object-fit:contain;object-position:left center;max-height:76px}
-.rolemark .guarantors-mark img{filter:contrast(1.3)}
 .mast h1{overflow-wrap:anywhere}
 .block>.text+h3{margin-top:36px}
 @media(max-width:480px){.mast h1{font-size:clamp(30px,9.8vw,46px)}}
