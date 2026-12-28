@@ -256,9 +256,14 @@ footer .scope-note strong{color:white}
 .golfstory,.study{padding-bottom:var(--gap)}
 .facts{margin-top:40px;grid-template-columns:repeat(4,1fr);padding-block:22px;border-block:1px solid var(--line);color:var(--muted)}
 .facts b{display:block;font-weight:520;font-size:clamp(30px,4vw,56px);letter-spacing:-.055em;line-height:1.25;color:var(--ink)}
-.position{margin-top:32px;padding:28px;background:var(--wash);border-radius:12px}
-.position small{display:block;margin-bottom:8px}
-.position h3+small{margin-top:28px;color:var(--blue)}
+.split>.label{align-self:start}
+.split>*{min-width:0}
+.golf-positioning{margin:32px 0 0;padding:clamp(18px,3vw,32px);background:var(--wash);border-radius:12px;overflow-wrap:anywhere}
+.golf-positioning div+div{margin-top:22px;border-top:1px solid var(--line);padding-top:22px}
+.golf-positioning dt{color:var(--muted);font-size:14px}
+.golf-positioning div+div dt{color:var(--blue)}
+.golf-positioning dd{margin:8px 0 0;font-size:clamp(22px,2.4vw,32px);font-weight:550;line-height:1.18;letter-spacing:-.04em;text-wrap:balance}
+.golf-positioning span{display:block;margin-top:8px;color:var(--muted);font-size:17px;line-height:1.5;font-weight:400;letter-spacing:normal}
 .split p:not(.label){margin-top:18px}
 .house{background:#073723;color:#f8f5eb;padding-block:var(--gap)}
 .house .golfpair{margin-block:36px;grid-template-columns:1fr 1fr}

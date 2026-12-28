@@ -39,6 +39,8 @@ for(const url of urls){
  }
  edges.set(file,links)
 }
+const golf=read('hissey-golf.html','utf8')
+assert(golf.includes('<dl class="golf-positioning">') && !golf.includes('class="position"'), 'Golf comparison must stay separate from the career grid')
 const visited=new Set(['index.html'])
 for(const page of visited) for(const target of edges.get(page))visited.add(target)
 assert.equal(visited.size,urls.length)
