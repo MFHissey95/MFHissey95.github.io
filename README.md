@@ -4,7 +4,7 @@ Open index.html locally to preview. The site uses relative links and works witho
 
 ## Edit
 
-- Change career profiles and essays in _source/cases.md and _source/notes.md. Keep the heading and metadata order. For new records add corresponding slugs in _source/build.mjs.
+- Change career profiles in _source/cases.md and the brand feature in _source/brand.mjs. Keep the heading and metadata order. For new records add corresponding slugs in _source/build.mjs.
 - Edit templates and other copy in _source/build.mjs, styles in style.css and mobile navigation in script.js.
 - Run node _source/build.mjs (Node 20+, no dependencies). Commit both source and generated HTML and sitemap together.
 - Check the preview locally before merging. Confirm any client claims and first-person articles with Michael before publishing.

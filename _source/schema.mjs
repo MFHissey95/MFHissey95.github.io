@@ -7,7 +7,7 @@ export function schema(key, title, pages, url, parent, isArticle) {
     knowsAbout:['Enterprise AI sales','B2B product marketing','US market entry','Revenue operations']}
   if(isArticle)delete person.worksFor
   const site={...id('site'),'@type':'WebSite',url:root,name:'Hissey GTM',publisher:id('michael')}
-  const type={about:'ProfilePage',experience:'CollectionPage',expertise:'CollectionPage',perspectives:'CollectionPage',contact:'ContactPage'}[key]||'WebPage'
+  const type={about:'ProfilePage',experience:'CollectionPage',expertise:'CollectionPage',contact:'ContactPage'}[key]||'WebPage'
   const page={'@type':type,'@id':url(key)+'#page',url:url(key),name:title,description:pages[key].description,isPartOf:id('site'),inLanguage:'en-US'}
   const graph=[site,person,page]
   if(key==='about')page.mainEntity=id('michael')
@@ -15,9 +15,6 @@ export function schema(key, title, pages, url, parent, isArticle) {
     page.mainEntity={'@id':url(key)+'#article'}
     graph.push({...page.mainEntity,'@type':'Article',headline:pages[key].title,author:id('michael'),url:url(key),description:page.description,mainEntityOfPage:{'@id':page['@id']}})
     const [section,...topics]={
-      'first-hire':['Founding teams','First GTM hire','Founder-led sales'],
-      pilot:['Enterprise AI','AI pilot evaluation','Incremental profit'],
-      conference:['Business development','B2B conference follow-up','Event attribution'],
       'enterprise-ai-sales':['Enterprise AI sales','Paid AI pilots','Rollout planning'],
       'us-market-entry':['US market entry','Customer segmentation','E-commerce retention'],
       'product-marketing':['B2B product marketing','Business cases','Return on investment'],

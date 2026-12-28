@@ -15,7 +15,7 @@ keys.unshift(start)
 const bodies=keys.reverse().map(key=>{
  const source=read(key+'.html')
  const body=source.split('<body>')[1].split('</body>')[0]
-   .replace(/src="([a-z]+\.(png|jpg|webp))"/g,(_,file,ext)=>'src="data:image/'+formats[ext]+';base64,'+readFileSync(file).toString('base64')+'"')
+   .replace(/src="([a-z-]+\.(png|jpg|webp))"/g,(_,file,ext)=>'src="data:image/'+formats[ext]+';base64,'+readFileSync(file).toString('base64')+'"')
    .replaceAll('href="experience.html#consulting-work"','href="#consulting-work"')
    .replace(/href="([\w-]+)\.html"/g,(_,slug)=>{
       if(!keys.includes(slug)) throw Error(slug)

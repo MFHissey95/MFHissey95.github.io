@@ -7,6 +7,7 @@ const titles=new Set(),descriptions=new Set(),edges=new Map()
 for(const url of urls){
  const file=new URL(url).pathname.slice(1)||'index.html'
  const html=read(file,'utf8')
+ assert(!/perspectives|(?:conference|pilot|first-hire)\.html/i.test(html),file)
  assert.equal(html.match(/<h1>/g)?.length,1,file)
  assert(html.includes('rel="canonical" href="'+url+'"'),file)
  assert(!/case stud(y|ies)/i.test(html),file)

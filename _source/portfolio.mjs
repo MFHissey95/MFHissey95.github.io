@@ -6,11 +6,11 @@ export const credits=[
  ['ovation.png','OvationCXM','Partnership Associate → Marketing Lead · 2019–2022','I joined in partnerships in 2019 and became Marketing Lead in 2020. Through 2022, I led marketing during a company rebrand and the run-up to a Series C. I worked with the executive team, product and sales to select industries, identify buyers and design campaigns around specific customer service problems.','I was also the lead copywriter and web designer. I managed advertising, landing pages, lead forms and automated email, and traced the path from a form submission through analytics and marketing automation into the CRM. That meant I was accountable for both the message a buyer saw and whether sales received the inquiry.','ovationcxm','My role at OvationCXM']
 ]
 export const questions=[
- ['When should a founder hire a first salesperson?','When the founder can show how several similar buyers moved from an initial problem to a purchase, a first salesperson has something to build on. If the product, buyer and use case change with every conversation, keep the founder involved in discovery.','first-hire','What the first GTM hire owns'],
+ ['When should a founder hire a first salesperson?','When the founder can show how several similar buyers moved from an initial problem to a purchase, a first salesperson has something to build on. If the product, buyer and use case change with every conversation, keep the founder involved in discovery.','markopolo','Building a regional sales operation'],
  ['How do you choose the first US customers to approach?','Look for a group of companies where the same person owns the problem, controls the workflow and has a reason to act soon. Compare how buyers respond to a concrete request, such as sharing a sample or bringing an operations lead into a call.','us-market-entry','Choosing a US market'],
  ['How do you tell whether an enterprise AI pilot worked?','Compare the outcome with the buyer’s existing process and count the extra work the new product creates. A retail campaign can increase orders while discounts eat up the extra margin. Compare profit per eligible shopper across groups.','enterprise-ai-sales','Designing a paid pilot'],
  ['What is the difference between product marketing and sales enablement?','Product marketing determines who the product is for, why they would choose it and what evidence supports that choice. Sales enablement puts that reasoning into the hands of a seller through discovery questions, demos, comparisons and tools a buyer can share.','brightmine','An enterprise software example'],
- ['How do you measure a conference’s contribution to sales?','Record the status of target accounts before the event. Afterward, separate new opportunities from reopened deals and track what buyers agree to do next.','conference','How I follow up after an event'],
+ ['How do you measure a conference’s contribution to sales?','Record the status of target accounts before the event. Afterward, separate new opportunities from reopened deals and track what buyers agree to do next.','revenue-operations','Tracking buyer actions'],
  ['What should a go-to-market advisor leave behind?','Agree on the decision first. A founder choosing a segment needs a ranked account list and evidence for each choice. A team losing momentum after demos needs a map of the buying process and a practical way to test what is going wrong.','consulting','How I scope advisory work']
 ]
 export const guideKeys=['enterprise-ai-sales','us-market-entry','product-marketing','revenue-operations']
@@ -27,9 +27,5 @@ export const searchTitles={
  about:'About Michael Hissey | Founding Head of GTM at Captur',
  contact:'Contact Michael Hissey | Advisory & Speaking',
  expertise:'B2B Go-to-Market Strategy & Sales Guides',
- perspectives:'Essays on Founder-Led Sales & Enterprise AI',
- consulting:'B2B Go-to-Market Consulting & Advisory',
- 'first-hire':'What a First GTM Hire Does at a Startup',
- pilot:'How to Evaluate an Enterprise AI Pilot',
- conference:'Conference Follow-Up for Enterprise Sales'
+ consulting:'GTM Consulting, Brand Strategy & Digital Development',
 }

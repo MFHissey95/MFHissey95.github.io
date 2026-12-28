@@ -231,3 +231,51 @@ footer .text{box-shadow:none}
 .scope-note strong{display:block;margin-bottom:4px}
 footer .scope-note{color:#c8ced8;border-color:#98b2ff;font-size:14px;margin:0 0 36px}
 footer .scope-note strong{color:white}
+
+.cap,.facts,.golfpair,.devices,.typepair{display:grid;align-items:center}
+.cap{grid-template-columns:5% 38% 1fr;padding:32px 0;gap:2%;border-top:1px solid var(--line);align-items:start}
+.cap small{color:var(--blue)}
+.cap .text{margin-top:12px}
+.credit .golfmark{height:auto}
+.golfintro{padding-block:var(--gap) 42px}
+.golfintro .lead{max-width:750px}
+.golfpair{grid-template-columns:1.72fr 1fr;align-items:stretch;border-radius:16px;overflow:hidden;background:#f5f2e9}
+.golfpair>img{object-fit:cover;height:100%;min-height:0}
+.golfpair>div{display:grid;place-items:center;padding:12%}
+.note{font-size:12px;color:var(--muted);margin-top:12px}
+.note a{text-decoration:underline}
+.golfstory,.study{padding-bottom:var(--gap)}
+.facts{margin-top:40px;grid-template-columns:repeat(4,1fr);padding-block:22px;border-block:1px solid var(--line);color:var(--muted)}
+.facts b{display:block;font-weight:520;font-size:clamp(30px,4vw,56px);letter-spacing:-.055em;line-height:1.25;color:var(--ink)}
+.position{margin-top:32px;padding:28px;background:var(--wash);border-radius:12px}
+.position small{display:block;margin-bottom:8px}
+.position h3+small{margin-top:28px;color:var(--blue)}
+.split p:not(.label){margin-top:18px}
+.house{background:#073723;color:#f8f5eb;padding-block:var(--gap)}
+.house .golfpair{margin-block:36px;grid-template-columns:1fr 1fr}
+.house .golfpair img{max-width:320px}
+.house .reverse{background:#12472f}
+.reverse img{filter:brightness(0) invert(96%) sepia(8%);width:62%}
+.typepair{grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.typepair h3,.devices strong{font-family:Georgia,serif;font-weight:400;letter-spacing:-.03em}
+.typepair p{color:#f5f2e9;margin-top:8px}
+.devices{grid-template-columns:3fr 1fr;gap:5%;padding:5%;background:#ecebe5;border-radius:16px}
+.desk,.phone{border:6px solid #1d211f;overflow:hidden;box-shadow:0 14px 30px #0d26151c}
+.desk{position:relative;border-radius:12px;background:#073723;color:white}
+.desk img{aspect-ratio:1.6;object-fit:cover;opacity:.58}
+.desk div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:end;padding:6%;background:linear-gradient(transparent,#001708d9);font-size:clamp(11px,1vw,16px)}
+.devices strong{display:block;font-size:clamp(21px,3.3vw,46px);line-height:1.06;margin:3% 0 5%}
+.phone{border-radius:24px;color:#073723;background:#faf7ef;padding:14% 10%;font-size:clamp(11px,1vw,15px)}
+.phone img{width:25%;margin-bottom:18%}
+.phone strong{font-size:clamp(19px,2vw,28px);margin-bottom:16%}
+.phone span{display:block;border-top:1px solid #07372340;padding:9% 0}
+@media(max-width:760px){
+.cap,.typepair,.devices{grid-template-columns:1fr;gap:16px}
+.golfstory .golfpair{grid-template-columns:1fr}
+.golfstory .golfpair>div{padding:20px}
+.golfstory .golfpair div img{width:145px}
+.facts{grid-template-columns:1fr 1fr;gap:22px;font-size:14px}
+.phone{width:min(215px,80%);padding:26px 20px;justify-self:center}
+.golfintro h1{font-size:clamp(36px,9vw,54px)}
+.desk img{aspect-ratio:1.2}
+}
