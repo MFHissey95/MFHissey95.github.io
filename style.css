@@ -212,7 +212,12 @@ footer .text{box-shadow:none}
 /* A portrait is also a direct email link on Home and About. */
 .portrait-mail{display:block;border-radius:18px}
 .portrait-mail img{transition:filter .28s ease}
-.portrait-mail:is(:hover,:focus,:active) img{filter:none}
+@media (hover:hover) and (pointer:fine){
+ .portrait-mail:hover img{filter:none}
+}
+.portrait-options{margin-top:10px;font-size:13px;line-height:1.6;color:var(--muted)}
+.portrait-options a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:680px){.portrait-options{display:none}}
 @media(prefers-reduced-motion:reduce){.portrait-mail img{transition:none}}
 .buyer-essay a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .buyer-essay a:hover{color:var(--ink)}

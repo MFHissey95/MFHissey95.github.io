@@ -18,7 +18,10 @@ const heading=(kicker,title,desc='')=>`<div class="intro wrap">${tag(kicker)}<h1
 const rows=(count=3)=>notes.slice(0,count).map(([title,sub,...rest],i)=>link(noteKeys[i],`<small>0${i+1}</small><div><h3>${title}</h3><p>${sub}</p></div><b>Read essay</b>${arrow}`,'row')).join('')
 const section=(title,contents,more='',id='')=>`<section class="wrap block"${id?' id="'+id+'" tabindex="-1"':''}><div class="line"><h2>${title}</h2>${more}</div>${contents}</section>`
 const scopeNote='<p class="scope-note"><strong>Consulting scope</strong> I can’t currently advise on edge AI products or services, including on-device AI models, or on any work involving computer vision or physical AI. I also decline projects directly related to my employer’s business or that conflict with my responsibilities.</p>'
-const photo='<a class="portrait-mail" href="mailto:michael@hisseygtm.com" aria-label="Email Michael Hissey" title="Email Michael Hissey"><img width="400" height="400" src="mike.png" alt="Michael Hissey"></a>'
+const emailQuery='to=michael%40hisseygtm.com&amp;subject=Hissey%20GTM%20inquiry'
+const emailLink='mailto:michael@hisseygtm.com?subject=Hissey%20GTM%20inquiry'
+const photo=`<a class="portrait-mail" href="${emailLink}" data-gmail="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;${emailQuery.replace('subject=', 'su=')}" aria-label="Email Michael Hissey" title="Email Michael Hissey"><img width="400" height="400" src="mike.png" alt="Michael Hissey"></a>
+<div class="portrait-options" hidden>Prefer another app? <a href="${emailLink}">Default mail app</a> · <a href="https://outlook.office.com/mail/deeplink/compose?${emailQuery}" target="_blank" rel="noopener noreferrer">Outlook</a></div>`
 const guides=records('guides')
 const fields=guides.map(([topic,title,lead],i)=>link(guideKeys[i],tag(topic+' ↗')+'<h3>'+title+'</h3><p>'+lead+'</p>')).join('')
 const guideList=()=>section('Practical guides','<div class="guides">'+fields+'</div>')

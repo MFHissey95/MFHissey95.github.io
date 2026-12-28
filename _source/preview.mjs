@@ -39,22 +39,13 @@ ${read('style.css')}
 </style></head><body>
 ${bodies.join('\n')}
 <script>
-const buttons=document.querySelectorAll('header button')
-function setOpen(button,open){
- button.setAttribute('aria-expanded', String(open))
- button.textContent=open?'Close ×':'Menu +'
-}
-buttons.forEach(button=>button.onclick=()=>setOpen(button,button.getAttribute('aria-expanded')!=='true'))
-document.addEventListener('keydown',e=>{
- if(e.key==='Escape')buttons.forEach(b=>{if(b.getAttribute('aria-expanded')==='true'){setOpen(b,false);b.focus()}})
-})
+${read('script.js')}
 window.addEventListener('hashchange',()=>{
  buttons.forEach(b=>setOpen(b,false))
  const target=document.getElementById(location.hash.slice(1))
  if(target && !target.classList.contains('page'))target.scrollIntoView()
  else window.scrollTo(0,0)
 })
-document.documentElement.classList.add('js')
 </script></body></html>`
 writeFileSync(output,html)
 
