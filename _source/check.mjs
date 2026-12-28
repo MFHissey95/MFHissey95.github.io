@@ -26,7 +26,7 @@ for(const url of urls){
  assert(!titles.has(title)&&!descriptions.has(desc),file)
  titles.add(title);descriptions.add(desc)
  if(['index.html','experience.html'].includes(file)){
-  assert.match(html,/Markopolo AI[^]*?href="experience.html#consulting-work"[^]*?<h3>Consulting Work<\/h3>[^]*?2025 — Present[^]*?<h3>Brightmine<\/h3>/)
+  assert.match(html,/Markopolo AI[^]*?href="experience.html#consulting-work"[^]*?<h3>Hissey GTM<\/h3>[^]*?2025 — Present[^]*?<h3>Brightmine<\/h3>/)
  }
  const links=[]
  for(const [,path] of html.matchAll(/(?:href|src)="([^"]+)"/g)){

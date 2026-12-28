@@ -135,6 +135,7 @@ footer .text{box-shadow:none}
  .remit{grid-area:1/2/3/3}
  .go{grid-area:1/3}
  .company small{display:none}
+ .company .consulting-scope{display:block;line-height:1.5;margin-bottom:6px}
  .marks{gap:4%}
  nav{gap:18px}
 }

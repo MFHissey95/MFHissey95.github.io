@@ -4,7 +4,7 @@ export function career(roles,keys,link){
     <div class="remit"><h4>${title}</h4><p>${outcome}</p></div>
     <small class="period">${period}</small><span class="go" aria-hidden="true">↗</span>`,'position'))
   rows.splice(keys.indexOf('brightmine'),0,`<a class="position" href="experience.html#consulting-work">
-    <div class="company"><h3>Consulting Work</h3><small>Hissey GTM</small></div>
+    <div class="company"><h3>Hissey GTM</h3><small class="consulting-scope">Brand, Product Marketing, GTM Strategy, and Revenue Operations Consulting</small></div>
     <div class="remit"><h4>Independent GTM Consultant</h4><p>I’ve written product launch materials for TheGuarantors, led a website redesign for Strata Alliance and moderated executive roundtables for The Ortus Club.</p></div>
     <small class="period">2025 — Present</small><span class="go" aria-hidden="true">↓</span></a>`)
   return '<div class="career">'+rows.join('')+'</div>'
