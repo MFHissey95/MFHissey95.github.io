@@ -20,10 +20,7 @@ const heading=(kicker,title,desc='')=>`<div class="intro wrap">${tag(kicker)}<h1
 const rows=(count=3)=>notes.slice(0,count).map(([title,sub,...rest],i)=>link(noteKeys[i],`<small>0${i+1}</small><div><h3>${title}</h3><p>${sub}</p></div><b>Read essay</b>${arrow}`,'row')).join('')
 const section=(title,contents,more='',id='')=>`<section class="wrap block"${id?' id="'+id+'" tabindex="-1"':''}><div class="line"><h2>${title}</h2>${more}</div>${contents}</section>`
 const scopeNote='<p class="scope-note"><strong>Consulting scope</strong> I can’t currently advise on edge AI products or services, including on-device AI models, or on any work involving computer vision or physical AI. I also decline projects directly related to my employer’s business or that conflict with my responsibilities.</p>'
-const emailQuery='to=michael%40hisseygtm.com&amp;subject=Hissey%20GTM%20inquiry'
-const emailLink='mailto:michael@hisseygtm.com?subject=Hissey%20GTM%20inquiry'
-const photo=`<a class="portrait-mail" href="${emailLink}" data-gmail="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;${emailQuery.replace('subject=', 'su=')}" aria-label="Email Michael Hissey" title="Email Michael Hissey"><img width="400" height="400" src="mike.png" alt="Michael Hissey"></a>
-<div class="portrait-options" hidden>Prefer another app? <a href="${emailLink}">Default mail app</a> · <a href="https://outlook.office.com/mail/deeplink/compose?${emailQuery}" target="_blank" rel="noopener noreferrer">Outlook</a></div>`
+const photo='<a class="portrait-link" href="https://www.linkedin.com/in/michael-hissey/" target="_blank" rel="noopener noreferrer" aria-label="View Michael Hissey on LinkedIn"><img width="400" height="400" src="mike.png" alt="Michael Hissey"></a>'
 const guides=records('guides')
 const fields=guides.map(([topic,title,lead],i)=>link(guideKeys[i],tag(topic+' ↗')+'<h3>'+title+'</h3><p>'+lead+'</p>')).join('')
 const guideList=()=>section('Practical guides','<div class="guides">'+fields+'</div>')
@@ -40,7 +37,7 @@ add('index','Michael Hissey | Hissey GTM','Michael Hissey leads all sales and ma
 <section class="hero wrap"><div>${tag('Michael Hissey &nbsp; / &nbsp; Brooklyn, NY')}<h1>I take emerging<br>technology<br><em>to market.</em></h1>
 <p class="lead">I’m Michael Hissey, Founding Head of GTM at Captur. I oversee all sales and marketing. Previously, I built Markopolo AI’s North American sales operation and led product marketing initiatives at Brightmine.</p>
 <div class="actions">${cta('experience','View experience')}${link('about','About me','text')}</div></div>
-<figure>${photo}<figcaption>Michael Hissey <span>Captur · Founding Head of GTM</span></figcaption></figure></section>
+<figure>${photo}</figure></section>
 <div class="timeline">${section('Career',career(roles,roleKeys,link),link('experience','All experience '+arrow,'text'))}</div>${marks}
 <div class="tint">${section('Perspectives',rows(2),link('perspectives','All essays '+arrow,'text'))}</div>`)
 add('experience','Experience','Explore Michael Hissey’s work at Captur, Markopolo AI, Brightmine, OvationCXM and consulting projects for TheGuarantors and Strata Alliance.',heading('Professional experience','Sales and marketing leadership','I moved from partnerships into marketing leadership at OvationCXM, then led product marketing programs at Brightmine. At Markopolo AI, I built the North American sales operation. Today I oversee all sales and marketing at Captur.')+section('Career',career(roles,roleKeys,link))+portfolio+section('Advisory work',scopeNote+cta('consulting','How I approach a project')))

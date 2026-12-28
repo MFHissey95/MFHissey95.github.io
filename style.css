@@ -19,9 +19,9 @@ h4{font-size:19px;letter-spacing:-.025em;line-height:1.32}
 em,i{font-style:normal}
 p{max-width:680px;color:var(--muted);margin:16px 0;text-wrap:pretty}
 img{display:block;width:100%;height:auto}
-small,figcaption,.byline,.crumb{font-size:13px;line-height:1.5;color:var(--muted);letter-spacing:0}
-.line,nav,.actions,figcaption,.byline,.other,.footerlinks{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
-.line,figcaption,.byline{justify-content:space-between}
+small,.byline,.crumb{font-size:13px;line-height:1.5;color:var(--muted);letter-spacing:0}
+.line,nav,.actions,.byline,.other,.footerlinks{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.line,.byline{justify-content:space-between}
 .label,.scope small,.mast small,.other small{font-size:12px;letter-spacing:.065em;font-weight:550;text-transform:uppercase;color:var(--muted);margin:0 0 22px}
 .label{display:flex;align-items:center;gap:11px}
 .label:before{content:'';width:7px;height:7px;flex:none;border-radius:50%;background:var(--blue)}
@@ -46,8 +46,6 @@ nav a:last-child:hover,.cta:hover{color:white;background:var(--blue)}
 .hero .lead{max-width:550px;font-size:clamp(17px,1.38vw,20px)}
 figure{justify-self:end;max-width:390px;width:100%}
 figure img{filter:grayscale(1) contrast(1.08);border-radius:18px;aspect-ratio:1;object-fit:cover}
-figcaption{margin-top:14px;gap:6px;font-size:12px}
-figcaption span{color:var(--muted)}
 .intro{padding:var(--gap) 0}
 .intro .lead{margin-bottom:0}
 .block,.split{padding-block:var(--gap)}
@@ -157,7 +155,6 @@ footer .text{box-shadow:none}
  .hero{grid-template-columns:1fr;gap:28px;position:relative}
  .hero figure{position:absolute;top:30px;right:0;width:50px}
  .hero figure img{border-radius:50%}
- figcaption{display:none}
  .hero .label{font-size:10px;letter-spacing:.045em;max-width:calc(100% - 56px);margin:0 0 36px;min-height:26px}
  .hero h1{font-size:clamp(36px,11.55vw,68px)}
  .hero .lead{margin-top:20px}
@@ -209,16 +206,12 @@ footer .text{box-shadow:none}
 .block>.text+h3{margin-top:36px}
 @media(max-width:480px){.mast h1{font-size:clamp(30px,9.8vw,46px)}}
 
-/* A portrait is also a direct email link on Home and About. */
-.portrait-mail{display:block;border-radius:18px}
-.portrait-mail img{transition:filter .28s ease}
+.portrait-link{display:block;border-radius:18px}
+.portrait-link img{transition:filter .28s ease}
 @media (hover:hover) and (pointer:fine){
- .portrait-mail:hover img{filter:none}
+ .portrait-link:hover img{filter:none}
 }
-.portrait-options{margin-top:10px;font-size:13px;line-height:1.6;color:var(--muted)}
-.portrait-options a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
-@media(max-width:680px){.portrait-options{display:none}}
-@media(prefers-reduced-motion:reduce){.portrait-mail img{transition:none}}
+@media(prefers-reduced-motion:reduce){.portrait-link img{transition:none}}
 .buyer-essay a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .buyer-essay a:hover{color:var(--ink)}
 .buyer-essay em{font-style:italic;color:inherit}
