@@ -87,12 +87,16 @@ figure img{filter:grayscale(1) contrast(1.08);border-radius:18px;aspect-ratio:1;
 .other small{margin:0}
 /* Public credits */
 .credits{padding:48px 0}
-.marks{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:center;gap:4%}
+.marks{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:center;gap:3%}
 .marks img{filter:grayscale(1);object-fit:contain;height:68px;transition:filter .2s}
 .marks img[src^="ortus"]{height:84px}
 .marks img[src="golf.png"]{height:100px}
 .marks a:is(:hover,:focus-visible) img{filter:none}
 .highlights{gap:34px 4%}
+@media(min-width:681px){.columns.highlights{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.marks img[src="vain.avif"]{max-width:110px;margin:auto}
+@media(min-width:681px) and (max-width:960px){.marks a:last-child{grid-column:2}}
+@media(max-width:680px){.marks a:last-child{grid-column:1/-1;width:44%;justify-self:center}}
 .highlights>div{display:flex;flex-direction:column;align-items:flex-start;border-top:1px solid var(--line);padding-top:24px}
 .highlights .label{margin-bottom:14px}
 .highlights h3{font-size:clamp(24px,2.25vw,32px)}
