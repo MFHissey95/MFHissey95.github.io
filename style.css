@@ -94,7 +94,23 @@ figure img{filter:grayscale(1) contrast(1.08);border-radius:18px;aspect-ratio:1;
 .marks a:is(:hover,:focus-visible) img{filter:none}
 .highlights{gap:34px 4%}
 @media(min-width:681px){.columns.highlights{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.marks img[src="vain.avif"]{max-width:110px;margin:auto}
+.marks a[href="vain.html"]{position:relative;width:100%;max-width:110px;justify-self:center}
+/* VAIN's source artwork is black. Its alpha channel defines the orange wordmark. */
+@supports (mask-image:url("vain.avif")) or (-webkit-mask-image:url("vain.avif")){
+ .marks a[href="vain.html"]::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:#e9913a;
+  -webkit-mask:url("vain.avif") center/contain no-repeat;
+  mask:url("vain.avif") center/contain no-repeat;
+  opacity:0;transition:opacity .2s;
+ }
+ .marks a[href="vain.html"] img{transition:opacity .2s}
+ .marks a[href="vain.html"]:is(:hover,:focus-visible)::after{opacity:1}
+ .marks a[href="vain.html"]:is(:hover,:focus-visible) img{opacity:0}
+ @media(prefers-reduced-motion:reduce){
+  .marks a[href="vain.html"]::after,.marks a[href="vain.html"] img{transition:none}
+ }
+}
 @media(min-width:681px) and (max-width:960px){.marks a:last-child{grid-column:2}}
 @media(max-width:680px){.marks a:last-child{grid-column:1/-1;width:44%;justify-self:center}}
 .highlights>div{display:flex;flex-direction:column;align-items:flex-start;border-top:1px solid var(--line);padding-top:24px}
