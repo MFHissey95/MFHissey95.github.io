@@ -6,6 +6,8 @@ import {fileURLToPath} from 'node:url'
 process.chdir(fileURLToPath(new URL('../',import.meta.url)))
 const records = name => read('_source/'+name+'.md','utf8').trim().split(/^# /m).slice(1).map(block=>block.trim().split('\n'))
 const projects=records('consulting'), projectKeys=['theguarantors','strata-alliance']
+import {createHash} from 'node:crypto'
+const asset=path=>path+'?v='+createHash('sha256').update(read(path)).digest('hex').slice(0,12)
 const roles = records('cases'), notes = records('notes')
 const roleKeys=['captur','markopolo','brightmine','ovationcxm'], noteKeys=['first-hire','pilot','conference']
 const pages={}
@@ -97,7 +99,7 @@ function render(k){
  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${name}</title><meta name="description" content="${description}"><link rel="canonical" href="${url(k)}">
 <meta property="og:title" content="${name}"><meta property="og:description" content="${description}"><meta property="og:image" content="${domain}mike.png"><meta property="og:url" content="${url(k)}"><meta property="og:type" content="${isArticle?'article':'website'}"><meta name="twitter:card" content="summary">
-<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="${asset('style.css')}"><script src="${asset('script.js')}" defer></script>
 <script type="application/ld+json">${schema(k,name,pages,url,section,isArticle)}</script></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap line">${link('index','Hissey <i>GTM</i>','brand')}<button aria-controls="menu" aria-expanded="false">Menu +</button><nav id="menu">${Object.entries(nav).map(([id,label])=>link(id,label,id===section?'current':'')).join('')}</nav></div></header>

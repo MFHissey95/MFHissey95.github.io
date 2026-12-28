@@ -30,7 +30,8 @@ for(const url of urls){
  const links=[]
  for(const [,path] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
   if(/^(https:|mailto:|#)/.test(path))continue
-  const [target,anchor]=path.split('#')
+  const [resource,anchor]=path.split('#')
+  const target=resource.split('?')[0]
   assert(existsSync(target),file+' missing '+path)
   if(anchor)assert(read(target,'utf8').includes('id="'+anchor+'"'),file+' missing anchor '+path)
   if(target.endsWith('.html'))links.push(target)
