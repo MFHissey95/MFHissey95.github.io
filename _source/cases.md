@@ -1,9 +1,9 @@
-# Captur
+# Captur AI
 Computer vision
 Founding Head of Go-to-Market
 2026 — Present
-I oversee all sales and marketing at Captur, from brand strategy and product positioning to demand generation, enterprise sales and revenue operations.
-Captur is a computer vision company working in logistics and mobility. I’m its Founding Head of Go-to-Market.
+I oversee all sales and marketing at Captur AI, from brand strategy and product positioning to demand generation, enterprise sales and revenue operations.
+Captur AI is a computer vision company working in logistics and mobility. I’m its Founding Head of Go-to-Market.
 Sales and marketing leadership • Brand strategy • Product marketing • Demand generation • Enterprise sales • Revenue operations
 
 ## Marketing leadership

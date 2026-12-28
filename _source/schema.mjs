@@ -1,7 +1,7 @@
 export function schema(key, title, pages, url, parent, isArticle) {
   const root=url('index'), id=part=>({'@id':root+'#'+part})
   const person={...id('michael'),'@type':'Person',name:'Michael Hissey',url:url('about'),
-    jobTitle:'Founding Head of Go-to-Market',worksFor:{'@type':'Organization',name:'Captur'},
+    jobTitle:'Founding Head of Go-to-Market',worksFor:{'@type':'Organization',name:'Captur AI'},
     image:root+'mike.png',sameAs:['https://www.linkedin.com/in/michael-hissey/'],
     alumniOf:{'@type':'CollegeOrUniversity',name:'Harvard University'},
     knowsAbout:['Enterprise AI sales','B2B product marketing','US market entry','Revenue operations']}
